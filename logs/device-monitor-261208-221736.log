@@ -1,0 +1,80 @@
+# TEST: Wi-Fi disabled for 30 s
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+# L5-6: HC-SR04 tamper detection + authenticated commands (HMAC, counter, TWDT)
+# BOOT: reset reason 1 = POWERON (power applied)
+# WDT: task watchdog 3 s, reset on expiry (ok)
+# topics: utm/si254/vereskul/tamper/{telemetry,event,status,security}, cmd utm/si254/vereskul/tamper/cmd, broker 172.20.10.11:1883
+# queues: meas 10, evt 32, cmd 4; comm period 1000 ms; console: help
+# WDT: acq task subscribed (ok)
+[   355][E][Preferences.cpp:503] getBytesLength(): nvs_get_blob len fail: key NOT_FOUND
+# SEC: NO KEY in NVS. Provision over USB: key <64 hex>  (all commands rejected)
+# Wi-Fi: connecting to "iPhone"... (status=6)
+# calibrated rest distance: 140.9 cm
+# EVENT #0 CALIBRATED (none) d=140.8 cm dev=0.0 dev_pk=0.0
+# Wi-Fi: connected, IP 172.20.10.2
+# MQTT: connecting to 172.20.10.11:1883 as si254-vereskul-tamper-5961DB91...
+# MQTT: connected, subscribed utm/si254/vereskul/tamper/cmd: ok
+# MQTT: events published: 1, queued: 0
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 10
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 20
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 30
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 40
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 50
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 60
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 70
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 80
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 90
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 100
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 110
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 120
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 130
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 140
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 150
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 160
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088
+# MQTT: telemetry published: 170
+# DIAG: link=UP tamper=0 q_meas=0/10 q_evt=0/32 sem_to=0 tick_miss=0 meas_drop=0 evt_over=0 mtx_to=0 echo_miss=0
+# DIAG: stack free min: acq=2576 app=2204 comm=6088

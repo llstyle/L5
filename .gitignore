@@ -1,0 +1,9 @@
+.pio/
+.vscode/
+include/secrets.h
+DEMTPI_SCREENS_REAL
+DEMTPI_SCREENS_REAL.zip
+tools/key.hex
+tools/counter.txt
+tools/captured.bin
+tools/__pycache__/
